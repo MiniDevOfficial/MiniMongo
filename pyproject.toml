@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minimongo"
+version = "1.0.0"
+authors = [
+    {name = "Sufyan"}
+]
+description = "Anime styled MongoDB wrapper for Motor"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "motor"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
